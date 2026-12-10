@@ -852,7 +852,7 @@ wheels = [
 
 [[package]]
 name = "tenzir-platform"
-version = "1.42.2"
+version = "1.42.3"
 source = { editable = "." }
 dependencies = [
     { name = "base58" },
