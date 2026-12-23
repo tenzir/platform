@@ -2,7 +2,8 @@
 
 # Setup
 
-Provisional workflow for the Terraform cloud setup.
+Provisional workflow. The example keeps its state locally; add a backend block
+to `provider.tf` to store it elsewhere.
 
 ## Requirements
 

@@ -1,11 +1,6 @@
 terraform {
-  cloud {
-    organization = "tenzir"
-    workspaces {
-      name = "aws-cloud-edition"
-    }
-  }
-  
+  # No backend block: the state is local (terraform.tfstate). Add the backend
+  # of your choice to share it.
   required_providers {
     aws = {
       source  = "hashicorp/aws"
